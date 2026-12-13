@@ -1,0 +1,17 @@
+AI Engineer, Northwind Labs
+
+What you'll do
+- Build retrieval augmented generation (RAG) pipelines over customer documents
+- Own prompt engineering and evaluation for the assistant
+- Ship Python services with FastAPI
+
+Requirements:
+- 1+ years of professional Python experience
+- Hands-on experience with LLMs and RAG in production
+- Experience with PyTorch or another deep learning framework
+- Familiarity with Docker and deploying to AWS
+- Strong written communication skills
+
+Nice to have:
+- Experience with fine-tuning and LoRA
+- Familiarity with pytest and CI/CD

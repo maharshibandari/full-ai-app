@@ -1,0 +1,16 @@
+Sample Candidate
+AI Engineer, 1.5 years, Python and LLM applications
+
+Experience
+AI Engineer, Loop Systems (2024 - 2026)
+- Built a retrieval augmented generation (RAG) service in Python and FastAPI over 40k documents.
+- Fine-tuned a small LLM with LoRA for ticket tagging; F1 0.71 against a 0.58 baseline.
+- Wrote an LLM evaluation harness in pytest covering 220 labelled prompts.
+- Trained PyTorch models and shipped them behind a REST API; Docker and AWS in production.
+- Used pandas and SQL for reporting, Power BI for dashboards.
+
+Data analyst intern, Kestrel Analytics (2023 - 2024)
+- Analysed 1.2M support rows in SQL and pandas.
+
+Skills: Python, PyTorch, scikit-learn, pandas, SQL, FastAPI, Docker, AWS, Git, pytest
+B.Tech Computer Science, 2023

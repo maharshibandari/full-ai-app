@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rolefit"
+version = "1.0.0"
+description = "A local job-application fit tracker: score a job description against a resume, offline"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Maharshi Bandari" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+rolefit = "rolefit.__main__:main"
+
+[tool.setuptools]
+packages = ["rolefit", "rolefit.engine"]
+
+[tool.setuptools.package-data]
+rolefit = ["static/*.css", "static/*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
